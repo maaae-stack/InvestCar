@@ -577,7 +577,7 @@
    "price": 22800,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "pskov",
+   "dest": "",
    "reserved": false,
    "imgs": [
     "img/skandic-sport-2027-b-1.jpg",
@@ -605,7 +605,7 @@
    "price": 26300,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "tver",
+   "dest": "",
    "reserved": false,
    "imgs": [
     "img/skandic-le-900-2027-1.jpg",
@@ -634,7 +634,7 @@
    "price": 26300,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "pskov",
+   "dest": "",
    "reserved": false,
    "imgs": [
     "img/skandic-le-900-2027-1.jpg",
